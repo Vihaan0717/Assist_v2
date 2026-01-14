@@ -1,0 +1,16 @@
+{
+  "name": "jarvis-ai",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "gapi-script": "^1.2.0",
+    "googleapis": "^148.0.0"
+  }
+}

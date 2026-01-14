@@ -1,0 +1,12 @@
+{
+  "user_name": "Kanna",
+  "emotional_state": "neutral",
+  "interests": ["Books", "coding", "AI", "space"],
+  "dislikes": ["slow internet", "bugs", "comparing", "Wasting Time"],
+  "health_stats": {
+    "last_checkup": "2026-01-14",
+    "status": "healthy"
+  },
+  "chat_history_summary": [],
+  "reminders": []
+}

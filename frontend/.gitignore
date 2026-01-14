@@ -1,0 +1,7 @@
+node_modules
+.env
+backend/node_modules
+frontend/node_modules
+backend/memory/user_data.json
+backend/.env
+dist
